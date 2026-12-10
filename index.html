@@ -492,10 +492,14 @@ footer{border-top:1px solid var(--line); margin-top:26px; background:var(--wash)
   .page select{max-width:100% !important; min-width:0}
   .page .ctl{flex-wrap:wrap; min-width:0}
 }
+#aaMoved { padding:9px 20px; font-size:13px; line-height:1.45; background:#fff7e6; border-bottom:1px solid #f0d9a8; color:var(--ink); }
+#aaMoved a { font-weight:600; white-space:nowrap; }
+html.embed #aaMoved { display:none; }
 </style>
 </head>
 
 <body>
+<div id="aaMoved" role="note" data-t="aaMoved">The Construction Advisor now lives inside <b>Architecture Advisor 2</b>, as its <b>Construct</b> step: one study, one file. This page still works and opens your saved files, but it is no longer updated. <a href="https://ncorticos.github.io/architecture-advisor-2-pt/">Open Architecture Advisor 2 →</a></div>
 
 <header>
   <div class="hbar">
@@ -10064,6 +10068,7 @@ Object.assign(STATIC_PT, {
   btnGo: 'Percorrer a envolvente',
   btnLoadSetup: 'Continuar uma avaliação guardada',
   btnSave: 'Guardar',
+  aaMoved: 'O Construction Advisor está agora dentro do <b>Architecture Advisor 2</b>, na etapa <b>Construir</b>: um só estudo, um só ficheiro. Esta página continua a funcionar e a abrir os seus ficheiros guardados, mas deixa de ser atualizada. <a href="https://ncorticos.github.io/architecture-advisor-2-pt/">Abrir o Architecture Advisor 2 →</a>',
   btnRestart: 'Mudar de local',
   btnInstall: "Instalar app",
   footInstall: "Para a usar como app: no Chrome ou no Edge, o ícone de instalação na barra de endereço; no Android, menu ⋮ → Instalar app; no iPhone ou iPad, Safari → Partilhar → Adicionar ao ecrã principal.",
